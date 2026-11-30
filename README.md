@@ -4,6 +4,11 @@ A server-side palindrome checker with a fairytale-inspired twist.
 
 Enter a word or name and the application checks whether it reads the same forwards and backwards. The palindrome validation happens on the Node.js server, with the result sent back to the browser and displayed on the page.
 
+## Live Demo
+
+[Try Mirror Mirror On The Wall](https://mirror-mirror-palindrome.onrender.com/)
+
+
 ![Mirror Mirror palindrome checker](img/mirror-palindrome-checker.png)
 
 ## How to Use
